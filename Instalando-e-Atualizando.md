@@ -1,9 +1,10 @@
-### Requisitos
+# 1 Instalando
 
+O Cashd pode ser instalado de diversas maneiras, este artigo vai cobrir as principais maneiras de instalar e atualizá-lo. Mas antes de fazer qualquer coisa, é importante saber se o seu sistema possui os **pré-requisitos**:
 1. Um sistema operacional Windows
 2. Python 3.10 ou superior instalado
 
-### Instalando pelo `pip` (recomendado)
+## 1.1 Instalando pelo `pip` (recomendado)
 
 Se seu Python estiver no PATH do sistema, simplesmente use o comando `pip` no terminal para instalar:
 
@@ -13,7 +14,7 @@ pip install cashd
 
 Se você recebe uma mensagem de erro informando que o comando `pip` não é reconhecido pelo sistema, [siga este tutorial](https://tecnoguia.istocks.club/como-adicionar-python-a-variavel-path-do-windows/2020-10-15/), depois insira o comando acima novamente.
 
-### Instalando direto pelo código
+### Instalando direto pelo código fonte
 
 (instruções em breve)
 
