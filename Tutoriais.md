@@ -26,3 +26,24 @@ Dentro de cada contexto, podemos ver que a barra superior contém abas, e seus n
 ![barra superior](https://github.com/VFLins/cashd/assets/42384822/d16ae900-fabe-418d-9853-223579615f52)
 
 No exemplo acima, vemos a barra superior no contexto de "Transações", perceba que temos duas *funções* neste contexto, uma para registrar novas transações e outra relacionada ao histórico de transações. Esta lógica se mantém ao longo de todos os contextos da interface do Cashd.
+
+# 2 Contexto "Transações"
+
+No contexto de transações, nós podemos fazer consultas e operações relacionadas às transações de cada cliente. Vamos entender o que podemos fazer em cada função disponível:
+
+## 2.1 Função "Adicionar transação"
+
+Esta função nos mostra o formulário de registro de transações que contém apenas três itens:
+
+1. **Seletor de cliente:** Um seletor com uma lista que mostra nome dos clientes cadastrados. Use o campo de pesquisa para encontrar um cliente rapidamente.
+   - Ao clicar em um nome, um indicador vai atualizar suas informações com o formato
+      > **Cliente:** {IdDoCliente}, {NomeSelecionado}
+
+      > **Saldo:** R$ {ValorDoSaldoDevedor}
+2. **Seletor de datas:** O seletor de datas vai mostrar a data atual por padrão.
+   - Por enquanto a data está sendo mostrada no formato MM/DD/AAAA por causa de uma limitação de uma dependência importante do Cashd.
+   - É possível alterar o valor da data digitando diretamente no campo ou clicando no ícone de calendário e depois escolhendo a data desejada com o mouse.
+3. **Seletor de valor:** No último campo você deve informar o valor da transação.
+   - Este campo aceita apenas números.
+   - Acima do campo é possível ver o valor que será interpretado pelo Cashd.
+   - O Cashd aceitará a inserção de uma nova transação enquanto o valor mostrado acima do campo for diferente de "0,00".
