@@ -2,7 +2,7 @@
 
 O Cashd pode ser instalado de diversas maneiras, este artigo vai cobrir as principais maneiras de instalar e atualizá-lo. Mas antes de fazer qualquer coisa, é importante saber se o seu sistema possui os **pré-requisitos**:
 1. Um sistema operacional Windows
-2. [Python 3.10 ou superior](https://www.python.org/downloads/windows/) instalado
+2. [Python 3.10 ou superior](https://www.python.org/downloads/windows/) instalado (ainda não suporta versões do python a partir da 3.13)
 
 ## 1.1 Instalando pelo `pip` (recomendado)
 
