@@ -1,22 +1,49 @@
 # 1 Instalando
 
 O Cashd pode ser instalado de diversas maneiras, este artigo vai cobrir as principais maneiras de instalar e atualizá-lo. Mas antes de fazer qualquer coisa, é importante saber se o seu sistema possui os **pré-requisitos**:
-1. Um sistema operacional Windows
-2. [Python 3.10 ou superior](https://www.python.org/downloads/windows/) instalado (ainda não suporta versões do python a partir da 3.13)
+1. Um sistema operacional Windows ou uma distribuição Linux
+2. [Python](https://www.python.org/downloads/) versão 3.10 à 3.12 instalado ([ainda não suporta versões do python a partir da 3.13](https://github.com/Avaiga/taipy/issues/2167))
 
 ## 1.1 Instalando pelo `pip` (recomendado)
 
 Se seu Python estiver no PATH do sistema, simplesmente use o comando `pip` no terminal para instalar:
 
-```
+```bash
 pip install cashd
 ```
 
-Se você recebe uma mensagem de erro informando que o comando `pip` não é reconhecido pelo sistema, [siga este tutorial](https://tecnoguia.istocks.club/como-adicionar-python-a-variavel-path-do-windows/2020-10-15/), depois insira o comando acima novamente.
+Caso queira instalar uma versão específica, adicione um [desses números de versão](https://pypi.org/project/cashd/#history) ao final do comando, exemplo caso queira instalar a versão 0.2.2:
+
+```bash
+pip install cashd==0.2.2
+```
+
+Se você instalou o Cashd no Windows e recebe uma mensagem de erro informando que o comando `pip` não é reconhecido pelo sistema, [siga este tutorial](https://tecnoguia.istocks.club/como-adicionar-python-a-variavel-path-do-windows/2020-10-15/), depois insira o comando acima novamente.
 
 ## 1.2 Instalando direto pelo código fonte
 
-(instruções em breve)
+Use este método caso você queira ter a opção de usar a versão de desenvolvimento do Cashd, este método também permite baixar algum lançamento estável, veja como fazer o download do código fonte abaixo:
+
+- **Versão de desenvolvimento** (*INSTÁVEL*): Vá para a [página inicial do repositório](https://github.com/VFLins/cashd) e clique em "Code", e depois em "Download ZIP", isto vai baixar um arquivo `cashd-main.zip` no seu computador, depois disso extraia a pasta "cashd-server".
+
+- **Versão estável:** Se quiser baixar uma versão específica, vá para [esta página](https://github.com/VFLins/cashd/tags) e clique em "zip" abaixo do nome da versão desejada, isto vai baixar um arquivo `cashd-<nome da versão>.zip` no seu computador. Nas versões 0.2.2 e anteriores, não haverão uma pasta "cashd-server", neste caso, apenas extraia a pasta na raíz do arquivo `.zip`, nas demais versões, extraia a pasta "cashd-server".
+
+> [!WARNING]
+> [A página de *tags* deste repositório](https://github.com/VFLins/cashd/tags) também contem versões retiradas por conter *bugs* relevantes, consulte [as versões registradas no PyPI](https://pypi.org/project/cashd/#history) para saber quais, prefira instalar uma versão que não tenha sido retirada.
+
+Depois de extrair, acesse a pasta pelo seu terminal e instale usando `pip`, exemplo no Windows com Powershell:
+
+```powershell
+Set-Location C:\Users\MeuUsuario\Downloads\cashd-server
+pip install .
+```
+
+Exemplo no em distribuições Linux com Bash:
+
+```bash
+cd /home/MeuUsuario/Downloads/cashd-server
+pip install .
+```
 
 # 2 Iniciando pela primeira vez
 
@@ -30,10 +57,10 @@ Simplesmente digite o comando:
 cashd
 ```
 
-E o programa deve iniciar em uma janela dentro de alguns segundos, também é possível iniciá-lo no navegador usando:
+E o programa deve iniciar no navegador dentro de alguns segundos, também é possível iniciá-lo em uma janela usando:
 
 ```
-cashd browser
+cashd --webview
 ```
 
 ## 2.2 Pelo python
