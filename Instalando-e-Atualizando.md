@@ -1,10 +1,14 @@
-# 1 Instalando
+# 1 `cashd-server`
 
 O Cashd pode ser instalado de diversas maneiras, este artigo vai cobrir as principais maneiras de instalar e atualizá-lo. Mas antes de fazer qualquer coisa, é importante saber se o seu sistema possui os **pré-requisitos**:
 1. Um sistema operacional Windows ou uma distribuição Linux
 2. [Python](https://www.python.org/downloads/) versão 3.10 à 3.12 instalado ([ainda não suporta versões do python a partir da 3.13](https://github.com/Avaiga/taipy/issues/2167))
 
-## 1.1 Instalando pelo `pip` (recomendado)
+## 1.1 Métodos de instalação
+
+O `cashd-server` deve ser instalado pelo código-fonte, mas existem algumas maneiras diferentes de realizar esta tarefa:
+
+### 1.1.1 Instalando pelo `pip` (recomendado)
 
 Se seu Python estiver no PATH do sistema, simplesmente use o comando `pip` no terminal para instalar:
 
@@ -20,7 +24,7 @@ pip install cashd==0.2.2
 
 Se você instalou o Cashd no Windows e recebe uma mensagem de erro informando que o comando `pip` não é reconhecido pelo sistema, [siga este tutorial](https://tecnoguia.istocks.club/como-adicionar-python-a-variavel-path-do-windows/2020-10-15/), depois insira o comando acima novamente.
 
-## 1.2 Instalando direto pelo código fonte
+### 1.1.2 Instalando direto pelo código fonte
 
 Use este método caso você queira ter a opção de usar a versão de desenvolvimento do Cashd, este método também permite baixar algum lançamento estável, veja como fazer o download do código fonte abaixo:
 
@@ -45,11 +49,11 @@ cd /home/MeuUsuario/Downloads/cashd-server
 pip install .
 ```
 
-# 2 Iniciando pela primeira vez
+## 1.2 Iniciando pela primeira vez
 
 Você pode iniciar o Cashd pela primeira vez de duas maneiras diferentes:
 
-## 2.1 Pelo terminal
+### 1.2.1 Pelo terminal
 
 Simplesmente digite o comando:
 
@@ -63,7 +67,7 @@ E o programa deve iniciar no navegador dentro de alguns segundos, também é pos
 cashd --webview
 ```
 
-## 2.2 Pelo python
+### 1.2.2 Pelo python
 
 1. Abra a GUI do interpretador do Python pelo menu iniciar
 2. Insira estas duas linhas de código:
@@ -78,13 +82,13 @@ Você pode mudar o valor de `with_webview` para `False` se quiser que o Cashd in
 
 Depois que abrir o Cashd pela primeira vez, você poderá adicionar um atalho no menu iniciar e na área de trabalho seguindo [estes passos]().
 
-# 3 Atualizando
+## 1.3 Atualizando
 
 Antes de atualizar o Cashd, é importante que você salve uma cópia dos seus dados para evitar perdas de informação. Você pode usar a própria interface do Cashd para realizar esta cópia, através do contexto de **Configurações**, na função "Backup".
 
 Assim como no processo de instalação, você também pode atualizar usando o gerenciador de pacotes `pip`, ou pelo código fonte:
 
-## 3.1 Atualizando pelo `pip` (recomendado)
+### 1.3.1 Atualizando pelo `pip` (recomendado)
 
 Depois de fazer o backup do seu banco de dados, use o comando abaixo para atualizar:
 
@@ -94,6 +98,28 @@ pip install --upgrade cashd
 
 Se você instalou em um [ambiente virtual](https://docs.python.org/pt-br/3/library/venv.html), se certifique de que você ativou o ambiente correto antes de iniciar a atualização.
 
-## 3.2 Atualizando pelo código fonte
+### 1.3.2 Atualizando pelo código fonte
 
 (Instruções em breve)
+
+# 2 `cashd-local`
+
+O `cashd-local` não precisa que dependências externas sejam instaladas separadamente, para encontrar a versão mais recente, acesse [esta página](https://github.com/VFLins/cashd/releases/latest) e baixe o instalador compatível com o seu sistema. Os links de download terão nomes como:
+
+- `cashd-deb-installer-x86_64.zip`
+- `cashd-rpm-installer-x86_64.zip`
+- `cashd-windows-installer-x86_64.zip`
+- `cashd-windows-installer-arm64.zip`
+ 
+O nome depois de `cashd` indica o sistema operacional onde este aplicativo deve ser instalado:
+
+- `deb` para distribuições Linux [baseadas em Debian](https://en.wikipedia.org/wiki/List_of_Linux_distributions#Debian-based)
+- `rpm` para distribuições Linux [baseadas em RPM](https://en.wikipedia.org/wiki/List_of_Linux_distributions#RPM-based)
+- `windows` para qualquer sistema Windows
+
+Já o nome depois de `installer` indica a arquitetura do processador:
+
+- `x86-64` para a maioria dos desktops e laptops tradicionais
+- `arm64` para os laptops mais recentes e a maioria dos tablets e smartphones.
+
+Para instalar, basta extrair o instalador de dentro arquivo `.zip` que será baixado, executá-lo, e seguir as instruções na tela.
