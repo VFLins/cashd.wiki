@@ -137,5 +137,5 @@ Por enquanto, o `cashd-local` não é capaz de atualizar por conta própria, par
 > [!WARNING]
 > Lembre-se de fazer backup do banco de dados antes de atualizar para evitar problemas.
 
-> [!INFO]
+> [!TIP]
 > Você pode voltar para uma versão anterior ao desinstalar o Cashd de seu computador, e instalar a versão desejada.
