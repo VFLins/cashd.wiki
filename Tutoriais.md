@@ -1,12 +1,14 @@
-# 1 Interface
+# 1 `cashd-server`
+
+## 1.1 Interface
 
 A maior parte das funcionalidades do Cashd está presente em sua interface, antes de mostrar o que você pode fazer com ela, vamos fazer um pequeno *tour* para entender como ela está estruturada.
 
-## 1.1 Navegação
+### 1.1.1 Navegação
 
 A interface do Cashd possui duas regiões dedicadas à navegação:
 
-### 1.1.1 Barra Lateral
+#### 1.1.1.1 Barra Lateral
 
 Usamos esta barra posicionada no lado esquerdo para trocar o **"Contexto"** de interação com o programa. Cada botão, exceto pelo primeiro representa um contexto que você poderá acessar, o primeiro botão serve apenas para expandir a barra e exibir os rótulos:
 
@@ -19,7 +21,7 @@ Já os demais botões vão cada um acessar um contexto diferente, são eles resp
 3. Estatísticas
 4. Configurações
 
-### 1.1.2 Abas superiores
+#### 1.1.1.2 Abas superiores
 
 Dentro de cada contexto, podemos ver que a barra superior contém abas, e seus nomes variam de acordo com o contexto, o objetivo é trocar a **"Função"** que vamos acessar em um dado contexto:
 
@@ -27,11 +29,11 @@ Dentro de cada contexto, podemos ver que a barra superior contém abas, e seus n
 
 No exemplo acima, vemos a barra superior no contexto de "Transações", perceba que temos duas *funções* neste contexto, uma para registrar novas transações e outra relacionada ao histórico de transações. Esta lógica se mantém ao longo de todos os contextos da interface do Cashd.
 
-# 2 Contexto "Transações"
+## 1.2 Contexto "Transações"
 
 No contexto de transações, nós podemos fazer consultas e operações relacionadas às transações de cada cliente. Vamos entender o que podemos fazer em cada função disponível:
 
-## 2.1 Função "Adicionar transação"
+### 1.2.1 Função "Adicionar transação"
 
 Esta função nos mostra o formulário de registro de transações que contém apenas três itens:
 
@@ -47,3 +49,7 @@ Esta função nos mostra o formulário de registro de transações que contém a
    - Este campo aceita apenas números.
    - Acima do campo é possível ver o valor que será interpretado pelo Cashd.
    - O Cashd aceitará a inserção de uma nova transação enquanto o valor mostrado acima do campo for diferente de "0,00".
+
+# 2 `cashd-local`
+
+(tutoriais em breve)
