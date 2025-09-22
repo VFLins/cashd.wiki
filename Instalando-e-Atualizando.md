@@ -104,7 +104,11 @@ Se você instalou em um [ambiente virtual](https://docs.python.org/pt-br/3/libra
 
 # 2 `cashd-local`
 
-O `cashd-local` não precisa que dependências externas sejam instaladas separadamente, para encontrar a versão mais recente, acesse [esta página](https://github.com/VFLins/cashd/releases/latest) e baixe o instalador compatível com o seu sistema. Os links de download terão nomes como:
+O `cashd-local` não precisa que dependências externas sejam instaladas separadamente, para encontrar a versão mais recente, acesse [esta página](https://github.com/VFLins/cashd/releases/latest) e baixe o instalador compatível com o seu sistema. Para saber qual deles você deve baixar, continue lendo.
+
+## 2.1 Escolhando o instalador para download
+
+Os links de download terão nomes como:
 
 - `cashd-deb-installer-x86_64.zip`
 - `cashd-rpm-installer-x86_64.zip`
@@ -122,4 +126,16 @@ Já o nome depois de `installer` indica a arquitetura do processador:
 - `x86-64` para a maioria dos desktops e laptops tradicionais
 - `arm64` para os laptops mais recentes e a maioria dos tablets e smartphones.
 
+## 2.2 Instalando
+
 Para instalar, basta extrair o instalador de dentro arquivo `.zip` que será baixado, executá-lo, e seguir as instruções na tela.
+
+## 2.3 Atualizando
+
+Por enquanto, o `cashd-local` não é capaz de atualizar por conta própria, para atualizá-lo, veja se existe uma versão mais recente disponível [aqui](https://github.com/VFLins/cashd/releases), depois faça o download e instalação como foi feito nos tópicos anteriores.
+
+> [!WARNING]
+> Lembre-se de fazer backup do banco de dados antes de atualizar para evitar problemas.
+
+> [!INFO]
+> Você pode voltar para uma versão anterior ao desinstalar o Cashd de seu computador, e instalar a versão desejada.
