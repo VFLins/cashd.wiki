@@ -1,37 +1,46 @@
-# 1 `cashd-server`
+# 1 Interface do Cashd
 
-## 1.1 Interface
+A maior parte das funcionalidades do Cashd está presente em sua interface, apenas alguns
+recursos úteis para o desenvolvedor podem ser encontrados fora da interface, para o usuário
+comum, tudo o que você pode querer usar estará dentro da janela do Cashd.
 
-A maior parte das funcionalidades do Cashd está presente em sua interface, antes de mostrar o que você pode fazer com ela, vamos fazer um pequeno *tour* para entender como ela está estruturada.
+Todas as distribuições do Cashd possuem _layouts_ e funcionalidades praticamente idênticas,
+então a maior parte do que será passado neste tutorial será válido para qualquer uma delas.
 
-### 1.1.1 Navegação
+## 1.1 Navegação
 
-A interface do Cashd possui duas regiões dedicadas à navegação:
-
-#### 1.1.1.1 Barra Lateral
-
-Usamos esta barra posicionada no lado esquerdo para trocar o **"Contexto"** de interação com o programa. Cada botão, exceto pelo primeiro representa um contexto que você poderá acessar, o primeiro botão serve apenas para expandir a barra e exibir os rótulos:
-
-![ícones da barra lateral](https://github.com/VFLins/cashd/assets/42384822/aaa15f13-63fe-452a-bbb7-6e3c0c24fa41)
-
-Já os demais botões vão cada um acessar um contexto diferente, são eles respectivamente:
+As funcionalidades deste _software_ estão separadas em seções, nesta ordem:
 
 1. Transações
-2. Clientes
+2. Novo cliente
 3. Estatísticas
 4. Configurações
 
-#### 1.1.1.2 Abas superiores
+<img
+  width="780"
+  height="76"
+  alt="Barra de navegação com quatro botões"
+  src="https://github.com/user-attachments/assets/12beb1fc-4278-4796-8287-268280ad1222"
+/>
 
-Dentro de cada contexto, podemos ver que a barra superior contém abas, e seus nomes variam de acordo com o contexto, o objetivo é trocar a **"Função"** que vamos acessar em um dado contexto:
+Para escolher a seção que deseja visitar, basta clicar no botão correspondente, e caso
+deseje entender como utilizar os recursos presentes nelas, basta continuar lendo.
 
-![barra superior](https://github.com/VFLins/cashd/assets/42384822/d16ae900-fabe-418d-9853-223579615f52)
+## 1.2 Seção "Transações"
 
-No exemplo acima, vemos a barra superior no contexto de "Transações", perceba que temos duas *funções* neste contexto, uma para registrar novas transações e outra relacionada ao histórico de transações. Esta lógica se mantém ao longo de todos os contextos da interface do Cashd.
+Esta é a principal página do Cashd, a principal funcionalidade aqui está em registrar,
+consultar e excluir transações de seus clientes, mas alguns outros recursos relacionados podem
+estar presentes, como veremos mais adiante.
 
-## 1.2 Contexto "Transações"
+Se estiver vendo em uma janela estreita do seu computador ou em um celular, esta tela se
+adaptará, mostrando um _layout_ de coluna única, caso esteja em um tablet ou uma janela larga do
+computador, você verá o _layout_ de duas colunas.
 
-No contexto de transações, nós podemos fazer consultas e operações relacionadas às transações de cada cliente. Vamos entender o que podemos fazer em cada função disponível:
+Caso esteja vendo uma coluna única nesta tela, um botão especial vai aparecer na parte superior,
+
+| Operações com o cliente selecionado | Selecionar um cliente |
+| :---                                | :---                  |
+| <img width="75" height="55" alt="Botão que indica troca para operações com o cliente selecionado" src="https://github.com/user-attachments/assets/ab061dc4-7e60-4eb4-a4dd-45bad9d9b36c" /> | <img width="74" height="56" alt="Botão que indica troca para seleção de clientes" src="https://github.com/user-attachments/assets/2bdf02ab-fc81-479b-8003-86b30837cc72" /> |
 
 ### 1.2.1 Função "Adicionar transação"
 
