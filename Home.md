@@ -6,14 +6,14 @@ Use os links abaixo para navegar pelos principais tópicos:
 
 
   <a href="https://github.com/VFLins/cashd/wiki/Instalando-e-Atualizando">
-    <img height=40 src="https://img.shields.io/badge/Instalando e atualizando-476eff?style=for-the-badge" alt="Install">
+    <img height=30 src="https://img.shields.io/badge/Instalando e atualizando-476eff?style=for-the-badge" alt="Install">
   </a>
 
   <a href="https://github.com/VFLins/cashd/wiki/Problemas-conhecidos">
-    <img height=40 src="https://img.shields.io/badge/Problemas conhecidos-476eff?style=for-the-badge" alt="Install">
+    <img height=30 src="https://img.shields.io/badge/Problemas conhecidos-476eff?style=for-the-badge" alt="Install">
   </a>
 
   <a href="https://github.com/VFLins/cashd/wiki/Tutoriais">
-    <img height=40 src="https://img.shields.io/badge/Tutoriais-476eff?style=for-the-badge" alt="Install">
+    <img height=30 src="https://img.shields.io/badge/Tutoriais-476eff?style=for-the-badge" alt="Install">
   </a>
 </div>
