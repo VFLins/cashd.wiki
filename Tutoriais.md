@@ -67,8 +67,8 @@ indicar que um cliente foi selecionado deixando a linha clicada marcada e mostra
 informações do cliente na parte superior:
 
 | <img height="500" alt="image" src="https://github.com/user-attachments/assets/d4f7fed3-8772-426f-a457-74180670b0b5" /> |
-| :---:                                |
-| O primeiro cliente da lista foi selecionado, e suas informações estão sendo apresentadas na parte superior |
+| :---                                |
+| O primeiro cliente da lista foi selecionado, e<br />suas informações estão sendo apresentadas<br />na parte superior. |
 
 Caso esteja usando um celular, ou uma janela estreita no desktop, clique no botão com
 símbolo de caixa registradora para realizar qualquer uma das ações disponíveis nesta
@@ -82,8 +82,9 @@ Para ver como cada operação é realizada, continue lendo.
 Esta função nos mostra o formulário de registro de transações que contém apenas
 dois itens:
 
-<img width="483" height="725" alt="image" src="https://github.com/user-attachments/assets/555ee21d-abaf-4f1c-9954-57e0268eb8e5" />
-
+| <img height="500" alt="image" src="https://github.com/user-attachments/assets/555ee21d-abaf-4f1c-9954-57e0268eb8e5" /> |
+| :--- |
+| O campo de data já vem preenchido com a<br />data atual. |
 
 1. **Seletor de datas:** O seletor de datas vai mostrar a data atual por padrão.
    - É possível alterar a data digitando diretamente no campo ou com o mouse,
@@ -99,3 +100,24 @@ Depois que tiver estes dois campos preenchidos, basta clicar no botão
 registrada com sucesso, você poderá perceber que o "Saldo devedor" informado
 na parte superior atualizará imediatamente.
 
+Por ser a funcionalidade mais usada nesta seção, sempre que você selecionar um
+cliente, a atenção será trazida para esta aba, poupando você de ter que clicar
+na aba "Nova transação" mostrada acima.
+
+### 1.2.3 Operações com o "Histórico" de transações de um cliente
+
+_Depois de ter um cliente selecionado_, você pode precisar ver as últimas
+transações registradas na conta dele, para fazer isso, clique na aba "Histórico".
+
+<img height="500" alt="image" src="https://github.com/user-attachments/assets/f4df177d-b7f1-4a0a-99de-82dee31b2486" />
+
+A lista de transações mostrada é ordenada cronologicamente, começando pela mais
+recente. Use o _scroll_ do mouse com o cursor dentro da lista de transações
+para ver transações mais antigas.
+
+Além de ver quais foram as últimas transações registradas na conta do cliente
+selecionado, você pode fazer outras ações relacionadas:
+
+#### 1.2.3.1 Excluir uma transação
+
+#### 1.2.3.2 Exportar um extrato das últimas transações realizadas
