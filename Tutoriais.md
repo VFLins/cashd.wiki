@@ -38,27 +38,64 @@ computador, você verá o _layout_ de duas colunas.
 
 Caso esteja vendo uma coluna única nesta tela, um botão especial vai aparecer na parte superior,
 
-| Operações com o cliente selecionado | Selecionar um cliente |
-| :---                                | :---                  |
 | <img width="75" height="55" alt="Botão que indica troca para operações com o cliente selecionado" src="https://github.com/user-attachments/assets/ab061dc4-7e60-4eb4-a4dd-45bad9d9b36c" /> | <img width="74" height="56" alt="Botão que indica troca para seleção de clientes" src="https://github.com/user-attachments/assets/2bdf02ab-fc81-479b-8003-86b30837cc72" /> |
+| :---                                | :---                  |
+| Operações com o cliente selecionado | Selecionar um cliente |
 
-### 1.2.1 Função "Adicionar transação"
+### 1.2.1 Selecionando um cliente
 
-Esta função nos mostra o formulário de registro de transações que contém apenas três itens:
+Todas as ações que podem ser realizadas nesta seção dependem de um cliente estar selecionado.
+Para selecionar um cliente, você precisa usar o _seletor de clientes_, que combina uma barra
+de pesquisa, uma lista com selecionáveis, e uma paginação.
 
-1. **Seletor de cliente:** Um seletor com uma lista que mostra nome dos clientes cadastrados. Use o campo de pesquisa para encontrar um cliente rapidamente.
-   - Ao clicar em um nome, um indicador vai atualizar suas informações com o formato
-      > **Cliente:** {IdDoCliente}, {NomeSelecionado}
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/6e44dd18-52f1-4bdb-a846-f2ffd6f76fde" />
 
-      > **Saldo:** R$ {ValorDoSaldoDevedor}
-2. **Seletor de datas:** O seletor de datas vai mostrar a data atual por padrão.
-   - Por enquanto a data está sendo mostrada no formato MM/DD/AAAA por causa de uma limitação de uma dependência importante do Cashd.
-   - É possível alterar o valor da data digitando diretamente no campo ou clicando no ícone de calendário e depois escolhendo a data desejada com o mouse.
-3. **Seletor de valor:** No último campo você deve informar o valor da transação.
+Use a barra de pesquisa para encontrar o cliente rapidamente, ela pode ser usada para
+encontrar clientes cadastrados pelo número de ID, qualquer parte do nome completo ou
+qualquer parte de do endereço completo.
+
+Os resultados estarão sempre ordenados pelo número ID, que são atribuídos automaticamente
+após realizar o cadastro de um cliente. Além disso, você pode sempre ver a lista completa
+ao deixar a barra de pesquisa vazia.
+
+Dependendo da quantidade de pessoas cadastradas, mostrar todos os clientes de uma vez pode
+ser muito pesado e deixar o Cashd lento, para contornar isto, os resultados são exibidos em
+páginas, clique nos botões na parte inferior para navegar entre as páginas.
+
+Para selecionar um cliente, basta clicar em um dos nomes exibidos na lista, o Cashd irá
+indicar que um cliente foi selecionado deixando a linha clicada marcada e mostrando as
+informações do cliente na parte superior:
+
+| <img height="500" alt="image" src="https://github.com/user-attachments/assets/d4f7fed3-8772-426f-a457-74180670b0b5" /> |
+| :---:                                |
+| O primeiro cliente da lista foi selecionado, e suas informações estão sendo apresentadas na parte superior |
+
+Caso esteja usando um celular, ou uma janela estreita no desktop, clique no botão com
+símbolo de caixa registradora para realizar qualquer uma das ações disponíveis nesta
+seção, caso esteja vendo em uma janela larga, apenas passe a usar a coluna do lado
+direito da janela.
+
+Para ver como cada operação é realizada, continue lendo.
+
+### 1.2.2 Criando uma "Nova transação"
+
+Esta função nos mostra o formulário de registro de transações que contém apenas
+dois itens:
+
+<img width="483" height="725" alt="image" src="https://github.com/user-attachments/assets/555ee21d-abaf-4f1c-9954-57e0268eb8e5" />
+
+
+1. **Seletor de datas:** O seletor de datas vai mostrar a data atual por padrão.
+   - É possível alterar a data digitando diretamente no campo ou com o mouse,
+     clicando no ícone de calendário.
+2. **Seletor de valor:** No último campo você deve informar o valor da transação.
    - Este campo aceita apenas números.
    - Acima do campo é possível ver o valor que será interpretado pelo Cashd.
-   - O Cashd aceitará a inserção de uma nova transação enquanto o valor mostrado acima do campo for diferente de "0,00".
+   - O Cashd só aceitará a transação quando o valor mostrado acima do campo for
+     diferente de zero.
 
-# 2 `cashd-local`
+Depois que tiver estes dois campos preenchidos, basta clicar no botão
+<kbd>Inserir</kbd> ou apertar a tecla <kbd>Enter</kbd>. Se a transação for
+registrada com sucesso, você poderá perceber que o "Saldo devedor" informado
+na parte superior atualizará imediatamente.
 
-(tutoriais em breve)
